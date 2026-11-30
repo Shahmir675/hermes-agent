@@ -398,6 +398,8 @@ Some internal modules left `tools/` for the package that owns their work. Pinned
 
 | Old module | Module now |
 |---|---|
+| `tools.browser_session_cdp` | `browser.session_cdp` |
+| `tools.browser_session_lifecycle` | `browser.session_lifecycle` |
 | `tools.send_message_tool` | `gateway.outbound.send` |
 | `tools.send_message_targets` | `gateway.outbound.targets` |
 
